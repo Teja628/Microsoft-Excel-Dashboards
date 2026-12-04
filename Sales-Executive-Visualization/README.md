@@ -27,4 +27,4 @@ Provides sales managers with an interactive multi-view Excel dashboard to monito
 - **Interactive Executive Drill-Down:** Combining a top-level **Region Slicer** with toggleable dashboard views (`Dashboard 1` through `Dashboard 4`) allows managers to compare top-performing and underperforming reps side-by-side in seconds.
 
 ## Dashboard Preview
-![Sales Executive Data Visualization](./Excel%20Dashboard%202%20Overview.png)
+https://github.com/Teja628/Microsoft-Excel-Dashboards/blob/main/Sales-Executive-Visualization/Dashboard%202%20Overview.png?raw=true
