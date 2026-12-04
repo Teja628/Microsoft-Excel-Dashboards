@@ -19,4 +19,4 @@ Provides executives and sales stakeholders with a consolidated view of sales per
 - **Revenue vs. Margin Balance:** Comparing revenue against gross profit and margin % across segments highlights where high top-line sales are paired with strong margins versus where cost of goods sold (`COGS`) or discounting compresses profitability.
 
 ### Dashboard Preview
-![ABC Executive Sales Dashboard](./dashboard-overview.png)
+https://github.com/Teja628/Microsoft-Excel-Dashboards/blob/main/ABC-Executive-Sales-Dashboard/Dashboard%201%20Overview.png?raw=true
