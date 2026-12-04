@@ -1,22 +1,30 @@
 # Sales Executive Data Visualization
 
 ## Objective
-Tracks 5-day sales performance (`Day1` through `Day5`), target attainment, and gap to target across 141 sales executives and 8 regions so sales managers can monitor daily momentum, compare regional attainment against targets, and spot executives needing coaching.
+Provides sales managers with an interactive multi-view Excel dashboard to monitor individual sales executive performance, target attainment (`Target Hit %`), and target gaps (`Away From Target %`) across 8 regional territories (`Chennai`, `Delhi`, `Mumbai`, `Nagpur`, `Patna`, `Pune`, `Ranchi`, `Surat`).
 
 ## Tools Used
-- **Microsoft Excel (`.xlsm`):** PivotTables, PivotCharts, Slicers, calculated sales/variance metrics (`Total Sales`, `Target Hit %`, `Away From Target %`), macro-enabled workbook structure (`.xlsm`), and dedicated `DASHBOARD` and `RAW DATA` sheets.
+- **Microsoft Excel (`.xlsm`):** PivotTables, PivotCharts (horizontal bar chart, pie chart, line chart), interactive Region Slicer, macro-enabled view toggles (`Dashboard 1`–`Dashboard 4` checkboxes), and structured data tracking (`Total Sales`, `Target`, `Target Hit %`, `Away From Target %`).
 
 ## Key KPIs Tracked
-- **Total Sales (5-Day):** 38,945 across 141 sales executives (avg. 276.21 per executive)
-- **Total Target:** 70,500 (500 per executive)
-- **Overall Target Achievement:** ~55.2% target attainment (~44.8% average gap away from target)
-- **Daily Sales Momentum:** Peaks on `Day4` (8,323 total; avg. 59.03) and is lowest on `Day5` (7,352 total; avg. 52.14)
-- **Regional Coverage:** 8 regions (`Nagpur`, `Mumbai`, `Pune`, `Chennai`, `Delhi`, `Patna`, `Surat`, `Ranchi`)
+*(Values below reflect the filtered **Mumbai** territory view shown in the preview; switching regions updates all four dashboard panels dynamically)*
+- **Top Performers — Total Sales (Dashboard 1):**
+  - **Kahkasha Parveen:** **351** (`70.20%` Target Hit)
+  - **Mukesh Nagar:** **351** (`70.20%` Target Hit)
+  - **Sheeba Joseph:** **344** (`68.80%` Target Hit)
+  - **Raj Verma:** **339** (`67.80%` Target Hit)
+  - **Sanju Ramdas:** **332** (`66.40%` Target Hit)
+- **Bottom Performers — Total Sales & Gap to Target (Dashboards 2 & 4):**
+  - **Omprakash O:** **143** (`71.40%` Away From Target)
+  - **Swarnlata Borse:** **189** (`62.20%` Away From Target)
+  - **Rohit Nishchal:** **207** (`58.60%` Away From Target)
+  - **Krishana Kumar:** **245** (`51.00%` Away From Target)
+  - **Manoj Kumar:** **281** (`43.80%` Away From Target)
 
 ## Key Insights
-- **Top-Performing Regions:** `Nagpur` (5,248 sales; 58.3% target hit) and `Mumbai` (5,197 sales; 57.7% target hit) lead regional attainment, whereas `Ranchi` (4,296 sales; 50.5% target hit) and `Surat` (4,512 sales; 53.1% target hit) trail further behind target.
-- **Day-to-Day Cadence:** Team output builds toward `Day4` (8,323) before dipping on `Day5` (7,352)—signaling an opportunity to tighten end-of-cycle follow-ups on Day 5.
-- **Targeted Coaching Focus:** With overall attainment around 55.2%, managers can filter by region or executive to prioritize support for high-gap territories and lower-performing reps.
+- **Clear Performance Spread Within Territories:** In the **Mumbai** region, top performers (**Kahkasha Parveen** and **Mukesh Nagar** at **351 sales**) achieve over **70% target attainment**, while lower-tier reps (**Omprakash O** at **143 sales**) remain **71.40% away from target**—pinpointing exact coaching priorities.
+- **Balanced Top-5 Share:** Among Mumbai's top five executives, target hit contribution is evenly distributed (`19%`–`21%` share each in Dashboard 3), showing consistent execution across the leading cohort rather than reliance on a single rep.
+- **Interactive Executive Drill-Down:** Combining a top-level **Region Slicer** with toggleable dashboard views (`Dashboard 1` through `Dashboard 4`) allows managers to compare top-performing and underperforming reps side-by-side in seconds.
 
 ## Dashboard Preview
-https://github.com/Teja628/Microsoft-Excel-Dashboards/blob/main/Sales-Executive-Visualization/Dashboard%202%20Overview.png?raw=true
+![Sales Executive Data Visualization](./Excel%20Dashboard%202%20Overview.png)
