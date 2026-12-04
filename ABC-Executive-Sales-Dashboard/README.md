@@ -21,4 +21,4 @@ Provides executives and sales leadership with a consolidated view of revenue, gr
 - **Monthly Revenue & Profit Trends:** Monthly revenue climbs from **January ($39K)** and **February ($36K)** to a mid-year peak in **June ($70K)** and **July ($66K)**, with a second surge in **November ($66K)**—while gross profit tracks consistently at roughly half of monthly revenue (`$17K`–`$31K`).
 
 ## Dashboard Preview
-![ABC Executive Summary & Profitability Dashboard](./Excel%20Dashboard%201%20Overview.jpg)
+https://github.com/Teja628/Microsoft-Excel-Dashboards/blob/main/ABC-Executive-Sales-Dashboard/Dashboard%201%20Overview.png?raw=true
