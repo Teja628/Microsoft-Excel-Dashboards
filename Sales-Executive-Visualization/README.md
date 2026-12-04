@@ -19,4 +19,4 @@ Tracks 5-day sales performance (`Day1` through `Day5`), target attainment, and g
 - **Targeted Coaching Focus:** With overall attainment around 55.2%, managers can filter by region or executive to prioritize support for high-gap territories and lower-performing reps.
 
 ## Dashboard Preview
-![Sales Executive Data Visualization](./sales-executive-dashboard.png)
+https://github.com/Teja628/Microsoft-Excel-Dashboards/blob/main/Sales-Executive-Visualization/Dashboard%202%20Overview.png?raw=true
